@@ -5,13 +5,115 @@
     margin: 0;
     box-sizing: border-box;
     font-family: "Inter", sans-serif;
-
 }
+
 :root{
     --titles:#444444;
-    --text:#444444af;
+    --text:#444444c7;
     --white:white;
     font-size: 62.5%;
 }
-/*  font-family: "Lexend Deca", sans-serif;
-*/
+
+/* ------------ MAIN LAYOUT ------------ */
+main{
+    width: 100%;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-inline: clamp(1.6rem, 5vw, 3.2rem);
+}
+
+/* ------------ HEADER ------------ */
+header{
+    width: 100%;
+    height: clamp(4rem, 6vw, 6rem);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+    padding-top: 1rem;
+}
+
+.logo{
+    font-family: "Lexend Deca", sans-serif;
+    color: var(--titles);
+    font-size: clamp(1.8rem, 2.5vw, 2.4rem);
+}
+
+/* Nav scales naturally on smaller screens */
+header nav{
+    width: min(70%,30rem);
+    display: flex;
+    justify-content: space-between;
+}
+
+header nav a{
+    text-decoration: none;
+    color: var(--text);
+    font-size: clamp(1.5rem, 1.5vw, 1.6rem);
+    font-weight: 600;
+}
+
+/* ------------ MAIN CONTENT ------------ */
+.main-content{
+    width: 100%;
+    min-height: 100dvh;
+    background-image: linear-gradient(rgba(0,0,0,0.15),rgba(0,0,0,0.15)),url(assets/images/alex-simpson-KGFyBulI-WA-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    border-radius: clamp(1.6rem, 4vw, 6.4rem);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ------------ MAIN TEXT ------------ */
+.main-text-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-inline: 2rem;
+}
+
+.main-text-container h1{
+    font-family: "Lexend Deca", sans-serif;
+    font-size: clamp(5rem, 8vw, 10rem);
+    color: var(--white);
+}
+
+.main-text-container h3{
+    font-family: "Lexend Deca", sans-serif;
+    font-size: clamp(2rem, 3vw, 3rem);
+    font-weight: 500;
+    margin-top: -0.5rem;
+    color: var(--white);
+}
+
+/* ------------ BUTTON ------------ */
+.main-btn{
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 3rem;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(7.3px);
+    -webkit-backdrop-filter: blur(7.3px);
+    border: 1px solid rgba(255, 255, 255, 0.43);
+    width: 15rem;
+    height: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: clamp(1.2rem, 2vw, 1.6rem);
+    font-weight: 500;
+    color: var(--white);
+    margin-top: 1.6rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.main-btn:hover{
+    background: rgba(255, 255, 255, 0.15);
+    transform: scale(1.05);
+}
